@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio Cá Nhân</title>
+
+<style>
+body{
+    font-family: Arial;
+    margin:0;
+    background:linear-gradient(to right, #0f172a, #1e293b);
+    color:white;
+    text-align:center;
+}
+
+header{
+    padding:40px;
+}
+
+.avatar{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    object-fit:cover;
+    border:3px solid white;
+    margin-bottom:10px;
+}
+
+section{
+    padding:20px;
+}
+
+.card{
+    background:#1e293b;
+    margin:15px auto;
+    padding:20px;
+    width:85%;
+    border-radius:15px;
+    box-shadow:0 0 10px rgba(0,0,0,0.5);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:scale(1.03);
+}
+
+.gallery{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    flex-wrap:wrap;
+}
+
+.gallery img{
+    width:220px;
+    height:140px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+footer{
+    background:#020617;
+    padding:15px;
+    margin-top:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+   <img src="file:///mnt/data/IMG_20260319_151552_605.jpg" class="avatar">
+
+    <h1>Nguyễn Thị Xuân Hòa</h1>
+    <p>Học sinh lớp 12C1</p>
+</header>
+
+<section>
+    <div class="card">
+        <h2>Thông tin cá nhân</h2>
+        <p>Họ tên: Nguyễn Thị Xuân Hòa</p>
+        <p>Lớp: 12C1</p>
+        <p>Trường: THPT Nguyễn Du - Bắc Ninh Hòa</p>
+        <p>Địa chỉ: Lạc Ninh, Bắc Ninh Hòa, Khánh Hòa</p>
+    </div>
+
+        <div class="card">
+    <h2>Kỹ năng</h2>
+    <p>Thiết kế website (HTML, CSS)</p>
+    <p>Sáng tạo nội dung</p>
+    <p>Làm việc nhóm hiệu quả</p>
+    <p>Quản lý thời gian</p>
+    <p>Tư duy sáng tạo</p>
+</div>
+
+    <div class="card">
+        <h2>Sở thích</h2>
+        <p>Nghe nhạc</p>
+        <p>Chơi game</p>
+        <p>Đi chơi với bạn</p>
+    </div>
+
+    <div class="card">
+        <h2>Hình ảnh</h2>
+        <div class="gallery">
+            <!-- ❗ DÁN ẢNH M Ở ĐÂY -->
+            <img src="LINK_ẢNH_CỦA_M">
+            <img src="https://picsum.photos/300/200?random=2">
+            <img src="https://picsum.photos/300/200?random=3">
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 - Portfolio của Nguyễn Thị Xuân Hòa</p>
+</footer>
+
+</body>
+</html>
